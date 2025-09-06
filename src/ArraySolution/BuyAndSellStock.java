@@ -45,7 +45,7 @@ public class BuyAndSellStock {
         }
         return profit;
     }
-    public static void main(String args[]){
+    public static void main(String[] args){
         System.out.println(maxProfit(new int[] {7,1,5,3,6,4}));
     }
 }
